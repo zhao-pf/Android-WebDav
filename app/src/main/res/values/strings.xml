@@ -1,3 +1,48 @@
 <resources>
-    <string name="app_name">WebDav Demo</string>
+    <string name="app_name">WebDAV</string>
+
+    <!-- Login -->
+    <string name="hint_url">WebDAV Server URL</string>
+    <string name="hint_account">Account</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_test_connection">Test Connection &amp; Save</string>
+    <string name="connection_success">Connection successful</string>
+    <string name="connection_failed">Connection failed: %s</string>
+    <string name="please_wait">Please wait</string>
+    <string name="connecting">Connecting…</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+
+    <!-- Browser -->
+    <string name="empty_folder">This folder is empty</string>
+    <string name="upload_file">Upload file</string>
+    <string name="action_download">Download</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_create">Create</string>
+    <string name="create_folder">New folder</string>
+    <string name="create_folder_title">New folder</string>
+    <string name="hint_folder_name">Folder name</string>
+    <string name="hint_new_name">New name</string>
+    <string name="rename_title">Rename</string>
+    <string name="file_icon">File icon</string>
+
+    <!-- Success -->
+    <string name="upload_success">File uploaded</string>
+    <string name="download_success">Downloaded to %s</string>
+    <string name="delete_success">Deleted</string>
+    <string name="rename_success">Renamed</string>
+    <string name="create_folder_success">Folder created</string>
+
+    <!-- Errors -->
+    <string name="error_list_failed">Failed to list files: %s</string>
+    <string name="error_upload_failed">Upload failed: %s</string>
+    <string name="error_download_failed">Download failed: %s</string>
+    <string name="error_delete_failed">Delete failed: %s</string>
+    <string name="error_rename_failed">Rename failed: %s</string>
+    <string name="error_create_folder_failed">Create folder failed: %s</string>
+    <string name="error_file_pick">Failed to pick file</string>
+
+    <!-- Confirm -->
+    <string name="confirm_delete_title">Confirm delete</string>
+    <string name="confirm_delete_message">Delete \"%s\"?</string>
 </resources>
